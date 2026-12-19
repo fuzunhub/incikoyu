@@ -51,6 +51,7 @@ Bu depo oyunun yayındaki sürümünü tutar (`index.html`, `manifest.webmanifes
 
 ## Son güncellemeler
 
+- Yarım kalan bölüme devam, Haftalık Yarış, 10 diyara ayrı müzik, görüş gönderme
 - Hata düzeltmeleri: kaybolan sandıklar, bekçi bölümü sonu, çıkış sorusu, can sayacı, dalış rekoru
 - 10 diyara 10 ayrı görünüm, sade harita, yeniden ayarlanan denge ve kayıt yedek kodu
 - Beş yeni açılan nesne: amfora, fıçı, kaplumbağa yumurtası, deniz kestanesi, mercan
