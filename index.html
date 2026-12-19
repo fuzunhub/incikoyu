@@ -187,6 +187,8 @@ button:disabled{opacity:.45;cursor:default;transform:none}
 .skbar.hot{border-color:#FFE27A;background:linear-gradient(90deg,rgba(190,70,10,.85),rgba(2,18,32,.8))}
 .skf{display:flex;align-items:center;gap:3px;flex:none}.skf svg{width:24px;height:24px}.skf b{font-size:20px;font-weight:600;min-width:12px}
 .skm{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}.skm small{font:700 12px var(--body);color:#FFE3C2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.skm small{font-size:13px!important}.sk2{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:700 14px var(--display);color:#FFE3C2;background:rgba(255,255,255,.1);border:2px dashed rgba(246,215,122,.6)}.sk2.on{background:radial-gradient(circle at 35% 30%,#FFF6C8,#FFD45A 55%,#E08A1A);color:#6B2E00;border:2px solid #FFF1C2;box-shadow:0 0 14px rgba(255,212,90,.8)}
+.lvsk{display:flex;flex-direction:column;gap:6px;padding:9px 12px;border-radius:14px;background:rgba(2,18,32,.5);border:1.5px solid rgba(255,138,42,.55)}.lvsk b{font:600 15px var(--display);color:#FFE3C2}.lvsk small{font:700 12px var(--body);color:#FFD08A}
 .skd{display:flex;gap:3px}.skd i{flex:1;height:7px;border-radius:9px;background:rgba(255,255,255,.16)}.skd i.m{box-shadow:0 0 0 1.5px #F6D77A}.skd i.on{background:linear-gradient(90deg,#FF8A2A,#FFD45A)}
 .sktxt{color:#FFD08A!important;font-weight:700}.skwarn{color:#FFB3A8!important;font-weight:700}
 .tool{flex-direction:column!important;gap:1px!important;padding:4px 2px 4px!important;border-radius:14px!important;justify-content:center}
@@ -493,7 +495,7 @@ addEventListener('error',e=>{try{const s=JSON.parse(localStorage.getItem('inciko
     <button class="iconbtn" id="setBtn" type="button" aria-label="Ayarlar">⚙</button>
   </div>
   <div class="grainbar" id="grainBar" aria-live="polite"><span class="gp" aria-hidden="true"></span><div class="gtx"><small>İnci Tanesi</small><b><span id="grainN">0</span><i> / 10.000</i></b></div><div class="gzone"><small id="grainZone">Bölge 1</small><div class="gbar"><i id="grainFill"></i></div></div></div>
-  <button type="button" class="skbar" id="skBar" aria-label="Kazanma serisi"><span class="skf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2.500-7 1.500 1 2 2 2 3.500C12 8 12.500 5 12 2z" fill="#FF8A2A"/><path d="M12 11c.6 2 3 3 3 5.500a3 3 0 0 1-6 0c0-2 2-3 3-5.500z" fill="#FFE27A"/></svg><b id="skN">0</b></span><span class="skm"><span class="skd" id="skDots"></span><small id="skT"></small></span></button>
+  <button type="button" class="skbar" id="skBar" aria-label="Kazanma serisi"><span class="skf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2.500-7 1.500 1 2 2 2 3.500C12 8 12.500 5 12 2z" fill="#FF8A2A"/><path d="M12 11c.6 2 3 3 3 5.500a3 3 0 0 1-6 0c0-2 2-3 3-5.500z" fill="#FFE27A"/></svg><b id="skN">0</b></span><span class="skm"><span class="skd" id="skDots"></span><small id="skT"></small></span><span class="sk2" aria-hidden="true">2×</span></button>
   <div class="mapwrap" id="mapView"><div class="dhead" id="dHead"></div><div class="map" id="map"></div></div>
   <div class="reef" id="reefView" hidden>
     <h2>İnci Sarayı <small id="palLv"></small></h2>
@@ -569,7 +571,7 @@ addEventListener('error',e=>{try{const s=JSON.parse(localStorage.getItem('inciko
   <h2 id="lvTitle">Bölüm 1</h2>
   <div class="bigstars" id="lvStars" style="font-size:40px"></div>
   <div class="boosts" id="lvBoosts"><small class="bh">Başlarken tahtaya koy <span id="lvCoins"></span></small><div class="bgrid" id="lvBgrid"></div></div>
-  <p class="sktxt" id="lvSk" hidden></p>
+  <div class="lvsk" id="lvSk" hidden></div>
   <button class="cta" id="lvPlay" type="button">Oyna</button>
   <button class="goldbtn" id="lvGold" type="button">Altın İnci</button>
   <p class="note" id="lvGoldNote">Aynı hedef, daha az hamle. Kazanırsan bölüme altın inci takılır.</p>
@@ -1873,7 +1875,7 @@ function win(){
     if(L.special==='treasure')coins=Math.round(prog[0]*(petLv()>=5?1.2:1));
     if(petLv()>=2)coins=Math.round(coins*1.1);
     S.stars[L.n-1]=Math.max(S.stars[L.n-1]||0,st);S.coins+=coins}
-  S.skP=0;let skMsg='';if(curMode==='normal'&&firstWin){S.sk=sk()+1;S.skBest=Math.max(S.skBest||0,S.sk);skMsg=S.sk===SK_SUPER?'10 seri! Süper Güç açıldı!':`Seri ${S.sk} · ${skNext()}`}
+  S.skP=0;let skMsg='';if(curMode==='normal'&&firstWin){S.sk=sk()+1;S.skBest=Math.max(S.skBest||0,S.sk);skMsg=S.sk===SK_SUPER?'10 seri! Süper Güç açıldı!':S.sk<SK_SUPER?`Seri ${S.sk}/10 · ${skLeft()}`:`Seri ${S.sk} · Süper Güç sende!`}
   save();petXP(curMode==='normal'?1:2);petEvent('cheer',5);
   buzz([20,40,20,40,60]);floats.push({x:OX+BW/2,y:OY+BH*.42,t:0,txt:'Hedef tamam!',big:1});
   const left=moves,gap=left?Math.min(.13,1.8/left):.13;
@@ -2339,9 +2341,10 @@ if(S.skP){S.sk=0;S.skP=0;save()}
 const skRisk=()=>!!L&&curMode==='normal'&&!S.stars[L.n-1]&&L.special!=='puzzle'&&L.special!=='treasure'&&sk()>0;
 const skLoseText=()=>hasSuper()?`Vazgeçersen ${sk()} bölümlük serin ve Süper Gücün gider!`:`Vazgeçersen ${sk()} bölümlük serin sıfırlanır.`;
 function breakStreak(){if(!skRisk()){S.skP=0;return false}const had=hasSuper();S.sk=0;S.skP=0;save();setTimeout(()=>{if(!$('home').hidden)mapToast(had?'Serin bitti, Süper Güç gitti!':'Serin bitti, yenisini yakala!')},700);return true}
-const skNext=()=>{const n=sk();return n<SK_WAVE?`${SK_WAVE-n} bölüm sonra: dalgayla başla`:n<SK_BOMB?`${SK_BOMB-n} bölüm sonra: kabarcıkla da başla`:n<SK_SUPER?`${SK_SUPER-n} bölüm sonra: Süper Güç`:'Süper Güç sende! Kaybetme'};
-function renderStreak(){const n=sk();$('skN').textContent=n;$('skT').textContent=skNext();$('skBar').classList.toggle('hot',hasSuper());
-  $('skDots').innerHTML=Array.from({length:SK_SUPER},(_,i)=>`<i class="${i<n?'on':''}${[SK_WAVE,SK_BOMB,SK_SUPER].includes(i+1)?' m':''}"></i>`).join('')}
+const skLeft=()=>hasSuper()?'Süper Güç sende! Kaybetme':`Süper Güç için ${SK_SUPER-sk()} bölüm kaldı`;
+function renderStreak(){const n=sk();$('skN').textContent=n;$('skT').textContent=skLeft();$('skBar').querySelector('.sk2').classList.toggle('on',hasSuper());$('skBar').classList.toggle('hot',hasSuper());
+  $('skDots').innerHTML=skDotsHtml()}
+function skDotsHtml(){const n=sk();return Array.from({length:SK_SUPER},(_,i)=>`<i class="${i<n?'on':''}${[SK_WAVE,SK_BOMB,SK_SUPER].includes(i+1)?' m':''}"></i>`).join('')}
 function skInfo(){$('featTitle').textContent='Kazanma serisi';$('featText').innerHTML=`Yeni bölümleri üst üste kazan:<br><b>3 seri:</b> bölüme bir dalgayla başla<br><b>6 seri:</b> bir de kabarcıkla başla<br><b>10 seri:</b> Süper Güç! Her elde bir kez bir özel objeyi 2 kat güçlü yap.<br>Bir bölümü kaybedersen seri sıfırlanır.${S.skBest?`<br>En uzun serin: <b>${S.skBest}</b>`:''}`;skArt();show($('featGo'),false);show($('ovFeat'),true)}
 function skArt(){const c=$('featArt').getContext('2d');c.clearRect(0,0,300,200);c.save();c.translate(80,30);drawSup(c,140,.6,0);drawPiece(c,{k:2,sp:'b',ph:0},7,7,126,.3);drawSup(c,140,.6,1);c.restore()}
 const doneN=()=>S.stars.filter(Boolean).length;
@@ -2379,7 +2382,8 @@ function openLevel(i){if(!canPlay(i)){mapToast(`Önce ${unlocked()+1}. bölümü
   $('lvGold').textContent=(g?'Altın İnci ✓ · ':'Altın İnci · ')+Math.max(8,Math.ceil(lv.moves*.72))+' hamle';
   $('lvGoldNote').textContent=g?'Bu bölümün altın incisi sende. İstersen yine oynayabilirsin.':'Aynı hedef, daha az hamle. Kazanırsan bölüme altın inci takılır ve 60 inci kazanırsın.';
   preSel.clear();renderBoosts();show($('lvBoosts'),lv.special!=='puzzle');
-  {const n=sk(),on=n>=SK_WAVE&&lv.special!=='puzzle';show($('lvSk'),on);if(on)$('lvSk').textContent=`Seri ${n}: dalga${n>=SK_BOMB?' + kabarcık':''}${n>=SK_SUPER?' + Süper Güç':''} hediye`}
+  {const n=sk(),e=$('lvSk'),gift=n>=SK_WAVE&&lv.special!=='puzzle'?`Bu bölümde hediye: dalga${n>=SK_BOMB?' + kabarcık':''}${n>=SK_SUPER?' + Süper Güç':''}`:'';show(e,true);
+    e.innerHTML=`<b>${hasSuper()?`Seri ${n} · Süper Güç sende`:skLeft()}</b><span class="skd">${skDotsHtml()}</span>`+(S.stars[i]?'<small>Tekrar oynadığın bölüm seriye sayılmaz</small>':'')+(gift?`<small>${gift}</small>`:'')}
   $('lvPlay').onclick=()=>startLevel(i);$('lvGold').onclick=()=>startLevel(i,'gold');show($('ovLevel'),true)}
 $('lvClose').onclick=()=>{show($('ovLevel'),false);/* bitmiş bir bölümün ekranında kalmasın: haritaya dön */if(!$('game').hidden)toMap()};
 $('dailyBtn').onclick=()=>startLevel(0,'daily');
