@@ -46,6 +46,7 @@ Bu depo oyunun yayındaki sürümünü tutar (`index.html`, `manifest.webmanifes
 
 ## Son güncellemeler
 
+- Daha akıcı hamleler: tahta sallanmıyor, objeler daha hızlı oturuyor, erken yapılan kaydırma kaybolmuyor
 - 1.000 bölüm: Diyar 5–10, altı yeni bekçi ve deniz sonu sahnesi
 - Harita tek parça: baştan sona kesintisiz kayar, "bölümüme dön" düğmesi
 - Bölümler sırayla açılır, bitenler tekrar oynanır; test modu kapalı
