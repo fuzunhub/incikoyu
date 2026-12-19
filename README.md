@@ -30,6 +30,7 @@ Fuzun Games'in su altı eşleştirme bulmacası. Büyük İnci 10.000 taneye bö
 - **Bekçiler:** her diyarın 100. bölümünde canı olan bir bekçi (Kum Yengeci, Düğümcü Yengeç, Hızlı Uskumru Sürüsü, Dev İstiridye, Huysuz Kirpi Balığı, Kabarcık Ejderi, Mürekkep Yavrusu, Gelgit Yengeçleri, Pas Kaptan, Örgü Ana). Eşleştirdiğin her canlı ona vurur; birkaç hamlede bir saldırır (kaya atar, ağ atar, satırları kaydırır). Yenilince kurtulur.
 - **Özel bölümler:** her 10 bölümde bir sırayla: *Hazine* (kaybetmek yok, topladığın her canlı bir inci), *Bulmaca* (tahta hep aynı, 3 hamlede çöz, can gitmez; beklersen ipucu gelir), *Kurtarma* (ağdaki yavruları kurtar).
 - **Derin Dalış** (deneme): alt sıranın kumunu temizledikçe 10 metre dal, Solgunluk yukarıdan kovalar; her 50 metrede bir yardım seç, rekorunu geç. Can harcamaz.
+- **Açılan nesneler:** amfora (inci döker), fıçı (özel obje verir), kaplumbağa yumurtası (yavru sütunu temizler), deniz kestanesi (3×3 patlar), mercan (3 vuruş, 15 inci).
 - **Solgun bölümler** (12, 38, 72, 140, 240 ... 940): tahta gri başlar, eşleştirdikçe renklenir; Solgunluk birkaç hamlede bir rengi geri emer. Hedef denizin tamamını renklendirmek.
 - **Özel objeler:** dalga (4'lü), kabarcık bombası (L/T), yunus (2×2), inci girdabı (5'li). Kendi renkleriyle eşleşince patlarlar; kaydırdığında da (eşleşme olsa da olmasa da) her zaman görevlerini yaparlar. Satın alınanlarla oyunda oluşturulanlar aynı çalışır. İki özel objeyi birbirine kaydırınca birleşik patlama olur.
 - **İnci harcama:** bölüm öncesi güçlendiriciler (dalga, kabarcık, yunus, girdap, +3 hamle) ve oyun içi aletler: Olta (yukarıdan misina iner, tek kareyi çeker), Kılıçbalığı (bir satırı keser), Gayzer (bir sütunu fışkırtır), Gelgit (tahtadaki her şeyin yerini değiştirir).
@@ -50,6 +51,7 @@ Bu depo oyunun yayındaki sürümünü tutar (`index.html`, `manifest.webmanifes
 
 ## Son güncellemeler
 
+- Beş yeni açılan nesne: amfora, fıçı, kaplumbağa yumurtası, deniz kestanesi, mercan
 - Yeni mod: Derin Dalış (deneme sürümü)
 - Solgun bölümler: gri denizi eşleştirerek renklendir
 - Günün Çarkı, Balina ve fazladan can (5+1)
