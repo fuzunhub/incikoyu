@@ -33,6 +33,7 @@ Fuzun Games'in su altı eşleştirme bulmacası. Büyük İnci 10.000 taneye bö
 - **İnci harcama:** bölüm öncesi güçlendiriciler (dalga, kabarcık, yunus, girdap, +3 hamle) ve oyun içi aletler: Olta (yukarıdan misina iner, tek kareyi çeker), Kılıçbalığı (bir satırı keser), Gayzer (bir sütunu fışkırtır), Gelgit (tahtadaki her şeyin yerini değiştirir).
 - **İnci Sarayı:** incilerle 10 parça kurulur (zemin, sütunlar, kubbe, kemer, bahçe, kuleler, fenerler, çeşme, inci taç). Kurtarılan bekçiler sarayda yüzer. **Hikaye Kitabı**'ndan izlenen sahneler tekrar açılır.
 - **Yavru balık:** besle, büyüt; 10 aşama (Yavru'dan Işık Taşıyıcı'ya), her aşama yeni bir avantaj ve görünüm verir. Adını sen koyarsın.
+- **Günün Çarkı:** günde bir çevirme; can, Olta, Kılıçbalığı, Gayzer, Gelgit, Balina (üç sırayı temizler), yunus ya da 100 inci. Hepsi çıkmadan aynı hediye tekrar gelmez. Can doluysa fazladan eklenir (5+1).
 - **Kazanma serisi:** yeni bölümleri üst üste kazan; 3 seride dalgayla, 6 seride kabarcıkla da başla, 10 seride **Süper Güç** açılır (her elde bir kez bir özel obje 2 kat güçlenir). Kaybedince seri sıfırlanır.
 - **Günlük Dalış**, **Altın İnci** meydan okuması (5 altın inci = **Altın Sandık**: 400 inci, 2 can, 3 bedava güçlendirici), **Resif** istasyonları ve **Deniz ansiklopedisi** kartları.
 - Uyarlanabilir müzik (haritada dolu, oyunda kısık), dokunmatik titreşim, iPhone çentik ve tam ekran desteği.
@@ -47,6 +48,7 @@ Bu depo oyunun yayındaki sürümünü tutar (`index.html`, `manifest.webmanifes
 
 ## Son güncellemeler
 
+- Günün Çarkı, Balina ve fazladan can (5+1)
 - Kazanma serisi ve Süper Güç
 - Daha akıcı hamleler: tahta sallanmıyor, objeler daha hızlı oturuyor, erken yapılan kaydırma kaybolmuyor
 - 1.000 bölüm: Diyar 5–10, altı yeni bekçi ve deniz sonu sahnesi
