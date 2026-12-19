@@ -51,6 +51,7 @@ Bu depo oyunun yayındaki sürümünü tutar (`index.html`, `manifest.webmanifes
 
 ## Son güncellemeler
 
+- Hata düzeltmeleri: kaybolan sandıklar, bekçi bölümü sonu, çıkış sorusu, can sayacı, dalış rekoru
 - 10 diyara 10 ayrı görünüm, sade harita, yeniden ayarlanan denge ve kayıt yedek kodu
 - Beş yeni açılan nesne: amfora, fıçı, kaplumbağa yumurtası, deniz kestanesi, mercan
 - Yeni mod: Derin Dalış (deneme sürümü)
